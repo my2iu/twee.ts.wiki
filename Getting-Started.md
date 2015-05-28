@@ -7,3 +7,5 @@ A Twee.ts webpage is normally run from the Internet, but when you are working di
 - Internet Explorer (versions 9+) does not need any changes
 - Chrome needs to be started with the `--allow-file-access-from-files` option
 - other web browsers will not run the Twee.ts game unless the Twee.ts files are served from a web server. Mongoose is a small light-weight web server that can be used for this purpose.
+
+Then, you can open the `game.html` file in your web browser and your Twee.ts game will start. Writing your game involves modifying the contents of this `game.html` file.
