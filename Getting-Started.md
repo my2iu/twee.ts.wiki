@@ -8,4 +8,4 @@ A Twee.ts webpage is normally run from the Internet. When you are working direct
 - Chrome needs to be started with the `--allow-file-access-from-files` option
 - other web browsers will not run the Twee.ts game unless the Twee.ts files are served from a web server before they will work
 
-Then, you can open the `game.html` file in your web browser and your Twee.ts game will start. Writing your game involves modifying the contents of this `game.html` file.
+Then, you can open the `start.html` file in your web browser and your Twee.ts game will start. Writing your game involves modifying the contents of this `start.html` file or associated files like `main.twee-ts`.
