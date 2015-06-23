@@ -9,3 +9,9 @@ A Twee.ts webpage is normally run from the Internet. When you are working direct
 - other web browsers will not run the Twee.ts game unless the Twee.ts files are served from a web server before they will work
 
 Then, you can open the `start.html` file in your web browser and your Twee.ts game will start. Writing your game involves modifying the contents of this `start.html` file or associated files like `main.twee-ts`.
+
+## Passages
+
+A Twee.ts game is divided up into passages. A passage is made up of paragraphs of text and some choices you can click on. When you make a choice, the game will show you a different passage describing what happened.
+
+To write a passage of text for your game, you need to edit the file `main.twee-ts`. 
