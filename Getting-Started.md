@@ -42,9 +42,19 @@ The text follows the [Markdown format](https://help.github.com/articles/markdown
 :: Happy Passage
 # Happiness
 
-Ebullient clouds of pure technicolor joy wrap and cuddle you. You smile in their warm embrace.
+Ebullient clouds of pure technicolor joy wrap and cuddle you. You smile 
+in their warm embrace.
 The happiness wells up inside of you until it bursts forth.
 
 "I love you!" you shout.
 ```
+
+When that passage is shown in the game, it will look like this:
+
+>#Happiness
+>
+>Ebullient clouds of pure technicolor joy wrap and cuddle you. You smile in their warm embrace. The happiness wells up inside of you until it bursts forth.
+>
+>"I love you!" you shout.
+
 
