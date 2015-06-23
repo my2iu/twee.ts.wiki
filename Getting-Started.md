@@ -14,4 +14,25 @@ Then, you can open the `start.html` file in your web browser and your Twee.ts ga
 
 A Twee.ts game is divided up into passages. A passage is made up of paragraphs of text and some choices you can click on. When you make a choice, the game will show you a different passage describing what happened.
 
-To write a passage of text for your game, you need to edit the file `main.twee-ts`. 
+To write a passage of text for your game, you need to edit the file `main.twee-ts`. You will see that there is already one passage there:
+
+```
+::Start
+
+Put your story here.
+```
+
+Every passage needs to have a name. You specify a name by using two colons `::` and then writing the name of the passage afterwards.
+
+```
+:: Passage Name
+```
+
+On the lines afterwards, you put all the text that should appear in the passage.
+
+```
+:: Passage Name
+
+This is a paragraph of text for the passage.
+```
+
