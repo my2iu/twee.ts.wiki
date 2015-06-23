@@ -36,3 +36,15 @@ On the lines afterwards, you put all the text that should appear in the passage.
 This is a paragraph of text for the passage.
 ```
 
+The text follows the [Markdown format](https://help.github.com/articles/markdown-basics/). To create a heading, you put a `#` at the start of a line. To create a paragraph, you need to put a blank space between your text. More details about Markdown can be found at the Markdown link provided above.
+
+```
+:: Happy Passage
+# Happiness
+
+Ebullient clouds of pure technicolor joy wrap and cuddle you. You smile in their warm embrace.
+The happiness wells up inside of you until it bursts forth.
+
+"I love you!" you shout.
+```
+
