@@ -57,4 +57,30 @@ When that passage is shown in the game, it will look like this:
 >
 >"I love you!" you shout.
 
+##Links and Choices
 
+When you start a Twee.ts game, the passage named `Start` is always shown first. To show other passages, you need to show choices or links to other passages in the text.
+
+Links to other passages can be written in two ways.
+
+The first is to write the name of a passage inside `[[ ]]` symbols. This will show the text inside the square brackets in the text as a link. When that link is clicked, the passage with the same name as the text will be shown. The example below shows a link saying `Castle of Doom`. When that linked is clicked, the passage named `Castle of Doom` will be shown.
+
+```
+::Start
+Do you dare enter the [[Castle of Doom]]?
+```
+
+The second way is when you want the text shown for the link to be different from the name of the passage where the link goes. You still use two square brackets for the links `[[ ]]`. Inside the square brackets though, you write 
+
+1. the text that you want to show in the text
+2. then you write `->`
+3. and then you write the name of the passage where you want the link to go
+
+Below is an example showing a link that says `Follow the sign directions`. Clicking on the link will take you to the passage named `Castle of Doom`.
+
+```
+:: Sign
+The sign says, "this way to the super happy fun castle."
+
+[[Follow the sign directions -> Castle of Doom]]
+```
