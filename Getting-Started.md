@@ -57,6 +57,8 @@ When that passage is shown in the game, it will look like this:
 >
 >"I love you!" you shout.
 
+If you want to include more complex text formatting, Markdown syntax also allows you to insert HTML code directly into your passage text.
+
 ##Links and Choices
 
 When you start a Twee.ts game, the passage named `Start` is always shown first. To show other passages, you need to show choices or links to other passages in the text.
@@ -84,3 +86,6 @@ The sign says, "this way to the super happy fun castle."
 
 [[Follow the sign directions -> Castle of Doom]]
 ```
+
+## Code
+
