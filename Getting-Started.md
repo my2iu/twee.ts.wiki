@@ -94,20 +94,20 @@ For writing more complex logic in your game, Twee.ts allows you to include Types
 The simplest way to include Typescript code in your game is to simply add the code to the `start.html` file. At around line 20, you should see a section that looks like this:
 
 ```
-		<script type="typescript" data-filename="_.ts">
-			// You can put Typescript code for initializing your game
-			// directly here (or in external Typescript files)
-		</script>
+<script type="typescript" data-filename="_.ts">
+	// You can put Typescript code for initializing your game
+	// directly here (or in external Typescript files)
+</script>
 ```
 
 You can insert your own code between the two script tags. For example, to make a variable for remembering how many coins you have, you would write
 
 ```
-		<script type="typescript" data-filename="_.ts">
-			// You can put Typescript code for initializing your game
-			// directly here (or in external Typescript files)
-			var coins = 0;
-		</script>
+<script type="typescript" data-filename="_.ts">
+	// You can put Typescript code for initializing your game
+	// directly here (or in external Typescript files)
+	var coins = 0;
+</script>
 ```
 
 You can also add Typescript code to your passages. To mix Typescript code in with your passage text, you need to surround the code with the tags `<%` and `%>`. For example, the following passage displays different things depending on how many coins there are.
