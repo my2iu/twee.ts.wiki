@@ -89,3 +89,43 @@ The sign says, "this way to the super happy fun castle."
 
 ## Code
 
+For writing more complex logic in your game, Twee.ts allows you to include Typescript code in your game. Typescript code is the same as JavaScript, but it includes some extra features that helps prevent errors in your game.
+
+The simplest way to include Typescript code in your game is to simply add the code to the `start.html` file. At around line 20, you should see a section that looks like this:
+
+```
+		<script type="typescript" data-filename="_.ts">
+			// You can put Typescript code for initializing your game
+			// directly here (or in external Typescript files)
+		</script>
+```
+
+You can insert your own code between the two script tags. For example, to make a variable for remembering how many coins you have, you would write
+
+```
+		<script type="typescript" data-filename="_.ts">
+			// You can put Typescript code for initializing your game
+			// directly here (or in external Typescript files)
+			var coins = 0;
+		</script>
+```
+
+You can also add Typescript code to your passages. To mix Typescript code in with your passage text, you need to surround the code with the tags `<%` and `%>`. For example, the following passage displays different things depending on how many coins there are.
+
+```
+::Candy machine
+
+There is a candy machine where you can insert coins and get candy.
+
+<% if (coins == 0) { %>
+   You don't have any money to put in the machine.
+<% } %>
+```
+
+If you want to display the value of a Typescript variable or expression, you can wrap the code with the `<%=` and `%>` tags.
+
+```
+::Wallet
+
+You check your wallet. You have <%= coins %> coins.
+```
