@@ -1,5 +1,32 @@
 # Passages
 
+Passages are specified by starting a line with the symbols `::` followed by the title of the passage. The text starting on the line after the passage title makes up the text of the passage.
+
+```
+:: Passage Title
+
+This is the text of the passage.
+```
+
+
+## Tags
+
+When specifying the passage title, you can supply some additional information about the passage in the form of tags. Tags are written after the title, and are in the form of a small snippet of text inside `[` and `]` symbols:
+
+```
+:: Passage Title [tag1] [tag2]
+```
+
+Tags can be in the form of a text label, like `silent` or `popup` or they can be in the form of a key-value pair separated by an equals sign like `count=5`.
+
+Some tags have a meaning to the Twee.ts game engine. Applying these tags to a passage affects how a passage is displayed.
+
+- `silent` is used when a passage should not be displayed. It is useful when a passage contains only code.
+- `popup` causes the passage to appear as a popup window over the current passage and not replace the current passage.
+- `nocheckpoint` tells Twee.ts not to start a new checkpoint when the passage is displayed. `silent` and `popup` passages automatically add the `nocheckpoint` tag to the passage during processing of the passage.
+
+Your story can use its own tags to influence how a passage is processed by the Twee.ts engine.
+
 
 
 ## Template Syntax
@@ -69,7 +96,7 @@ template language
   code is executed to create the Markdown. Not later in links etc. (important for vars and stuff in links, also, you can't style the Markdown output until after all the Markdown is generated)
   two blank lines for paragraphs don't include code
   blank space before and after passage are eliminated
-tags
+tags - tag methods, tags during passage processing
 this and Passage
 links?
 
@@ -94,6 +121,7 @@ checkpointing mechanism
 randomness and checkpointing
 what's allowed in a checkpoint
 disabling undos
+forcing a new checkpoint in the middle of passage processing?
 
 
 ------
